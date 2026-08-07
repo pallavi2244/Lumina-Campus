@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Event Hub - Event Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "outline": "#727687",
+                            "on-surface-variant": "#424656",
+                            "inverse-primary": "#b3c5ff",
+                            "error": "#ba1a1a",
+                            "surface-variant": "#e0e3e5",
+                            "secondary-fixed-dim": "#bdc7d6",
+                            "on-primary-container": "#f8f7ff",
+                            "surface-tint": "#0054d6",
+                            "on-secondary-container": "#5b6572",
+                            "primary-fixed-dim": "#b3c5ff",
+                            "tertiary-container": "#007c98",
+                            "error-container": "#ffdad6",
+                            "surface-bright": "#f7f9fb",
+                            "primary-fixed": "#dae1ff",
+                            "primary": "#0050cb",
+                            "on-tertiary": "#ffffff",
+                            "surface-container-high": "#e6e8ea",
+                            "on-background": "#191c1e",
+                            "surface": "#f7f9fb",
+                            "background": "#f7f9fb",
+                            "outline-variant": "#c2c6d8",
+                            "on-tertiary-fixed-variant": "#004e60",
+                            "on-tertiary-fixed": "#001f28",
+                            "on-primary-fixed-variant": "#003fa4",
+                            "on-secondary-fixed-variant": "#3e4853",
+                            "secondary-fixed": "#d9e3f2",
+                            "surface-dim": "#d8dadc",
+                            "tertiary-fixed-dim": "#4cd6ff",
+                            "on-error-container": "#93000a",
+                            "tertiary": "#006278",
+                            "on-error": "#ffffff",
+                            "on-secondary-fixed": "#131c27",
+                            "tertiary-fixed": "#b7eaff",
+                            "surface-container": "#eceef0",
+                            "on-primary": "#ffffff",
+                            "surface-container-lowest": "#ffffff",
+                            "inverse-surface": "#2d3133",
+                            "inverse-on-surface": "#eff1f3",
+                            "on-tertiary-container": "#effaff",
+                            "on-secondary": "#ffffff",
+                            "secondary": "#555f6c",
+                            "on-primary-fixed": "#001849",
+                            "primary-container": "#0066ff",
+                            "on-surface": "#191c1e",
+                            "secondary-container": "#d9e3f2",
+                            "surface-container-low": "#f2f4f6",
+                            "surface-container-highest": "#e0e3e5"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px",
+                            "2xl": "1rem",
+                            "3xl": "1.5rem"
+                    },
+                    "spacing": {
+                            "lg": "24px",
+                            "xl": "40px",
+                            "gutter": "16px",
+                            "md": "16px",
+                            "sm": "12px",
+                            "margin-mobile": "16px",
+                            "base": "8px",
+                            "margin-desktop": "32px",
+                            "container-max": "1280px",
+                            "xs": "4px",
+                            "banner-height": "400px"
+                    },
+                    "fontFamily": {
+                            "body-lg": [
+                                    "Inter"
+                            ],
+                            "display-lg": [
+                                    "Inter"
+                            ],
+                            "headline-md": [
+                                    "Inter"
+                            ],
+                            "headline-lg-mobile": [
+                                    "Inter"
+                            ],
+                            "label-sm": [
+                                    "Inter"
+                            ],
+                            "label-md": [
+                                    "Inter"
+                            ],
+                            "headline-lg": [
+                                    "Inter"
+                            ],
+                            "body-md": [
+                                    "Inter"
+                            ]
+                    },
+                    "fontSize": {
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "display-lg": [
+                                    "48px",
+                                    {
+                                            "lineHeight": "56px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-lg-mobile": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "label-sm": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "letterSpacing": "0.05em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "label-md": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "letterSpacing": "0.01em",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "headline-lg": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "fontWeight": "400"
+                                    }
+                            ]
+                    }
+            },
+                },
+            }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .soft-shadow {
+            box-shadow: 0px 4px 20px rgba(0, 102, 255, 0.05);
+        }
+        
+        .hover-lift {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 8px 30px rgba(0, 102, 255, 0.12);
+        }
+
+        .gradient-btn {
+            background: linear-gradient(135deg, #0066FF 0%, #00D1FF 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar (Transactional - Hidden for strict flow, but requested in prompt, assuming 'Details' allows nav context here) -->
+<!-- Note: Following prompt 'Include sticky TopAppBar and Footer.' -->
+<header class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl shadow-sm sticky top-0 w-full z-50">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 transition-all duration-300 ease-in-out hover:scale-105 hidden md:block">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="menu">menu</span>
+</button>
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary transition-all duration-300 ease-in-out hover:scale-105" href="#">
+                    Campus Event Hub
+                </a>
+</div>
+<div class="hidden md:flex items-center gap-lg">
+<!-- Active state not applicable strictly for 'Details' unless it maps to Discover, let's keep neutral -->
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Discover</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">My Schedule</a>
+</div>
+<div class="flex items-center gap-2 relative">
+<div class="relative hidden sm:block">
+<input class="pl-10 pr-4 py-2 bg-surface-container rounded-full border border-surface-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none text-body-md font-body-md transition-all duration-200 w-48 lg:w-64" placeholder="Search Events..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+</div>
+<button class="hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 transition-all duration-300 ease-in-out hover:scale-105 sm:hidden">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<!-- Breadcrumb / Back Link -->
+<div class="mb-lg">
+<a class="inline-flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#events">
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_back">arrow_back</span>
+                Back to Events
+            </a>
+</div>
+<!-- Bento Grid Layout for Details -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg relative">
+<!-- Left Column: Hero Image & Core Info (Spans 8 cols on LG) -->
+<div class="lg:col-span-8 flex flex-col gap-lg">
+<!-- Event Banner -->
+<div class="w-full h-64 md:h-96 rounded-3xl overflow-hidden relative soft-shadow">
+<img class="w-full h-full object-cover" data-alt="A vibrant, high-quality photograph of a modern university auditorium filled with students engaged in a tech conference. The lighting is bright and airy, with soft natural light streaming from large windows. The overall aesthetic is professional, academic, and energetic, perfectly suited for a light-mode modern corporate design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPQ4W3xGE1rS47IujSH87Mk-QItUwEB15a3Mbqez44zPxmv0-rA6flWkDkfM6cdqEpfK0fIM1kDf0TlzAz4v8MjKWVGH2zL4sV4w51K94149p2YB2oCYCh3EkA3RHSjYIZT5-TQqb6AWGHkoqwbhFBql04cbGjkr6Zc9cLXIwxk3cLADaFlxo_ibEQqOx2USx8oz_-TlI6l9K8RYIfzwCzgnVDcnOpt1E0Wp4DJ_2d1yqKP8uJND3gBg"/>
+<!-- Overlay Badge -->
+<div class="absolute top-md right-md bg-secondary text-on-secondary px-3 py-1 rounded-full font-label-sm text-label-sm shadow-md backdrop-blur-md bg-opacity-90 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="check_circle">check_circle</span>
+                         Available Seats
+                    </div>
+</div>
+<!-- Title & Organiser -->
+<div class="glass-panel p-lg rounded-3xl soft-shadow">
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-md mb-md">
+<div>
+<div class="inline-flex items-center gap-2 bg-surface-container text-on-surface-variant px-3 py-1 rounded-full font-label-sm text-label-sm mb-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="school">school</span>
+                                 Academic Series
+                             </div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">Future of AI in Academic Research Symposium</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Organized by <span class="font-medium text-primary">Computer Science Dept.</span></p>
+</div>
+<!-- Secondary Action -->
+<button class="p-3 bg-surface rounded-full text-outline hover:text-primary hover:bg-primary-container/10 transition-colors soft-shadow self-start hidden md:block">
+<span class="material-symbols-outlined" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+</div>
+<!-- Description section -->
+<div class="bg-surface-bright p-lg rounded-3xl soft-shadow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md">About This Event</h2>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-4">
+<p>
+                            Join us for an immersive day exploring the transformative role of Artificial Intelligence in modern academic research methodologies. This symposium brings together leading experts, faculty researchers, and industry pioneers to discuss both the practical applications and ethical considerations of AI tools.
+                        </p>
+<p>
+                            Attendees will participate in hands-on workshops, hear keynote presentations from distinguished scholars, and engage in panel discussions aimed at shaping the future guidelines for AI usage in university-level research projects.
+                        </p>
+<h3 class="font-label-md text-label-md text-on-surface mt-md mb-2">Key Topics:</h3>
+<ul class="list-disc pl-5 space-y-1">
+<li>Generative AI for Literature Reviews</li>
+<li>Ethical Frameworks for Data Analysis</li>
+<li>Future Trends in Computational Research</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky Sidebar with Details & CTA (Spans 4 cols on LG) -->
+<div class="lg:col-span-4 relative">
+<div class="sticky top-[100px] flex flex-col gap-lg">
+<!-- Action Card -->
+<div class="glass-panel p-lg rounded-3xl soft-shadow border border-surface-variant">
+<!-- Quick Details -->
+<div class="flex flex-col gap-md mb-xl">
+<div class="flex items-start gap-4">
+<div class="bg-primary-container/10 p-3 rounded-2xl text-primary flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Date &amp; Time</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">October 24, 2024</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">9:00 AM - 4:00 PM</p>
+</div>
+</div>
+<div class="w-full h-px bg-surface-variant"></div>
+<div class="flex items-start gap-4">
+<div class="bg-primary-container/10 p-3 rounded-2xl text-primary flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Venue</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Innovation Center</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Main Campus, Building B</p>
+</div>
+</div>
+<div class="w-full h-px bg-surface-variant"></div>
+<div class="flex items-start gap-4">
+<div class="bg-primary-container/10 p-3 rounded-2xl text-primary flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="person_add">person_add</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Capacity</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">150 Attendees</p>
+<p class="font-body-md text-body-md text-primary font-medium text-sm">42 Seats Remaining</p>
+</div>
+</div>
+</div>
+<!-- CTA Button -->
+<a class="w-full block text-center gradient-btn text-on-primary font-label-md text-label-md py-4 rounded-xl hover-lift shadow-lg" href="../register_for_event/register.html">
+                            Register Now
+                        </a>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant mt-4">
+                            Registration closes on Oct 20th
+                        </p>
+</div>
+<!-- Map Placeholder -->
+<div class="bg-surface-bright rounded-3xl soft-shadow p-2 h-48 overflow-hidden relative">
+<div class="absolute inset-0 bg-surface-variant/20 flex items-center justify-center rounded-3xl z-10 pointer-events-none">
+<div class="bg-surface p-2 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+</div>
+</div>
+<img class="w-full h-full object-cover rounded-2xl opacity-60" data-alt="A clean, minimalist 2D digital map illustration of a university campus, rendered in light cool tones (light blues and grays) typical of modern corporate design. A prominent location marker highlights a specific building." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5CnUlW0WyoycIkqAYtizk1PHaKqIOdtC3aLo43H6iEw0e-Z1poWaAS1u4sot2alYfi_6OED2Y1JAWtjjxMebbdSd0ZY7aImB3BnjSbbCwMSXzZSzXx8HaQj_cLRjNar4VOu9xnUhRyni03xhRR6bsjrmPcEd_lQJWufTgzVjLlgaTuJBUVR6jYBy1nf5NR7CWyrPvLG75y7hQF4-cTifoTf7v69lGmfjLCs4vBMSe8UaO24RP5y2tsw"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-lowest w-full mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg px-margin-mobile md:px-margin-desktop py-xl max-w-container-max mx-auto">
+<div class="flex flex-col gap-md">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Campus Event Hub</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Empowering academic connections through seamless event discovery and management.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md font-semibold text-on-surface mb-2">Discover</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Discover</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Manage</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md font-semibold text-on-surface mb-2">Support</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Support</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Contact Us</a>
+</div>
+</div>
+<div class="w-full border-t border-surface-variant px-margin-mobile md:px-margin-desktop py-md text-center max-w-container-max mx-auto">
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">© 2024 Campus Event Hub. All rights reserved.</span>
+</div>
+</footer>
+</body></html>
