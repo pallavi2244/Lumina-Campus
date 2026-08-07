@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Event Hub - Contact</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "outline": "#727687",
+                        "on-surface-variant": "#424656",
+                        "inverse-primary": "#b3c5ff",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e0e3e5",
+                        "secondary-fixed-dim": "#bdc7d6",
+                        "on-primary-container": "#f8f7ff",
+                        "surface-tint": "#0054d6",
+                        "on-secondary-container": "#5b6572",
+                        "primary-fixed-dim": "#b3c5ff",
+                        "tertiary-container": "#007c98",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f7f9fb",
+                        "primary-fixed": "#dae1ff",
+                        "primary": "#0050cb",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e6e8ea",
+                        "on-background": "#191c1e",
+                        "surface": "#f7f9fb",
+                        "background": "#f7f9fb",
+                        "outline-variant": "#c2c6d8",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "on-tertiary-fixed": "#001f28",
+                        "on-primary-fixed-variant": "#003fa4",
+                        "on-secondary-fixed-variant": "#3e4853",
+                        "secondary-fixed": "#d9e3f2",
+                        "surface-dim": "#d8dadc",
+                        "tertiary-fixed-dim": "#4cd6ff",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#006278",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#131c27",
+                        "tertiary-fixed": "#b7eaff",
+                        "surface-container": "#eceef0",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-tertiary-container": "#effaff",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#555f6c",
+                        "on-primary-fixed": "#001849",
+                        "primary-container": "#0066ff",
+                        "on-surface": "#191c1e",
+                        "secondary-container": "#d9e3f2",
+                        "surface-container-low": "#f2f4f6",
+                        "surface-container-highest": "#e0e3e5"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "lg": "24px",
+                        "xl": "40px",
+                        "gutter": "16px",
+                        "md": "16px",
+                        "sm": "12px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "margin-desktop": "32px",
+                        "container-max": "1280px",
+                        "xs": "4px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl shadow-sm">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full transition-all duration-300 ease-in-out hover:scale-105">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Campus Event Hub</h1>
+</div>
+<button class="p-2 text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full transition-all duration-300 ease-in-out hover:scale-105">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<div class="mb-xl text-center md:text-left">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-sm">Contact Us</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">We're here to help you navigate campus life. Reach out with any questions, feedback, or event suggestions.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl">
+<!-- Contact Form -->
+<div class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_4px_20px_rgba(0,102,255,0.05)]">
+<form class="space-y-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="name">Full Name</label>
+<input class="w-full rounded-lg border border-surface-variant bg-surface-bright text-on-surface px-md py-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="name" name="name" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="email">University Email</label>
+<input class="w-full rounded-lg border border-surface-variant bg-surface-bright text-on-surface px-md py-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="email" name="email" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="subject">Subject</label>
+<select class="w-full rounded-lg border border-surface-variant bg-surface-bright text-on-surface px-md py-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors appearance-none" id="subject" name="subject">
+<option>General Inquiry</option>
+<option>Event Suggestion</option>
+<option>Technical Support</option>
+<option>Partnership</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-xs" for="message">Message</label>
+<textarea class="w-full rounded-lg border border-surface-variant bg-surface-bright text-on-surface px-md py-sm focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors resize-none" id="message" name="message" rows="4"></textarea>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-[#00D1FF] text-white font-label-md text-label-md rounded-lg py-sm px-lg min-h-[48px] hover:shadow-[0px_8px_30px_rgba(0,102,255,0.12)] transition-shadow duration-300" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+<!-- Contact Info & Map -->
+<div class="space-y-lg flex flex-col">
+<div class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_4px_20px_rgba(0,102,255,0.05)] flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-md">Get in Touch</h3>
+<div class="space-y-sm mb-lg">
+<div class="flex items-center gap-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary bg-primary-container/10 p-2 rounded-full">mail</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Email</p>
+<p class="font-body-md text-body-md">support@campuseventhub.edu</p>
+</div>
+</div>
+<div class="flex items-center gap-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary bg-primary-container/10 p-2 rounded-full">phone</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Phone</p>
+<p class="font-body-md text-body-md">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="flex items-center gap-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary bg-primary-container/10 p-2 rounded-full">schedule</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Office Hours</p>
+<p class="font-body-md text-body-md">Mon - Fri: 9:00 AM - 5:00 PM</p>
+</div>
+</div>
+<div class="flex items-center gap-md text-on-surface-variant">
+<span class="material-symbols-outlined text-primary bg-primary-container/10 p-2 rounded-full">location_on</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Location</p>
+<p class="font-body-md text-body-md">Student Union Building, Room 204</p>
+</div>
+</div>
+</div>
+<div class="flex gap-md mb-lg">
+<a class="p-2 bg-surface-container rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="p-2 bg-surface-container rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined">forum</span>
+</a>
+<a class="p-2 bg-surface-container rounded-full text-on-surface-variant hover:text-primary hover:bg-primary-container/10 transition-colors" href="#">
+<span class="material-symbols-outlined">groups</span>
+</a>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="w-full h-64 rounded-2xl overflow-hidden bg-surface-container-high relative shadow-[0px_4px_20px_rgba(0,102,255,0.05)]">
+<img class="w-full h-full object-cover" data-alt="A detailed map visualization showing a modern university campus layout. The map features a light mode aesthetic with soft pastel greens for parks, clean light gray roads, and subtle blue accents marking key campus buildings like the Student Union. The design is clean, minimalist, and easy to read, with soft rounded edges on the geographic features." data-location="University Campus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFjNYXcrUOS9FCxYSDqFYhiBF5D0g3XgLLbQx3inNgQO-YStiRQrkFM_prwkBVvvXKqmrgOwSE6tQcJxT7_77cNmYEuSC0Fb8P6eObPyzZPnCp3qctoBaKTY-L9_9zlcfD9mOmMuvVxr-aLcxiK3bVkoe_61hf3-IAvKPE4PR7hWSjlKsZmGesUZkB73_YapWhSSWeiihomHsAw-HW9lsZTdVu-yhUOcplpiD1uHDwcGx3JdyCfJkxWg"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-surface/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-sm border border-outline-variant/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Campus Map</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-xl flex justify-center">
+<a class="inline-flex items-center gap-2 text-primary font-label-md text-label-md hover:underline transition-all" href="../home_campus_event_hub/index.html">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                Back to Home
+            </a>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-xl bg-surface-container-low dark:bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg px-margin-mobile md:px-margin-desktop py-xl max-w-container-max mx-auto">
+<div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface mb-md">Campus Event Hub</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Campus Event Hub. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Discover</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Manage</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Support</a>
+</div>
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-primary font-medium hover:underline transition-opacity duration-200 hover:opacity-80" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</body></html>
